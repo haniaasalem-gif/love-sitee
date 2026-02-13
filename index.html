@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  text-align: center;
+  color: #fff;
+}
+
+.container {
+  padding: 50px 20px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #fff;
+  color: #ff4d6d;
+  font-size: 18px;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.hidden {
+  display: none;
+}
+
+.card {
+  margin-top: 20px;
+  font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Happy Birthday & Valentine My Love 💖</h1>
+  <p>I made this just for you 🥺</p>
+
+  <button onclick="showOptions()">Click Here 💌</button>
+
+  <div id="options" class="hidden">
+    <p>Choose one 😍</p>
+
+    <button onclick="showMessage(1)">💖 Love Letter</button>
+    <button onclick="showMessage(2)">🎁 Surprise</button>
+    <button onclick="showMessage(3)">💭 Memory</button>
+  </div>
+
+  <div id="message" class="card"></div>
+</div>
+
+<script>
+function showOptions() {
+  document.getElementById("options").classList.remove("hidden");
+}
+
+function showMessage(option) {
+  let text = "";
+
+  if(option === 1){
+    text = "You are my favorite person in the whole world 💕 I love you more than words can say 🥺";
+  }
+  else if(option === 2){
+    text = "Your surprise is: A big hug + kisses + a special gift waiting for you 😍🎁";
+  }
+  else if(option === 3){
+    text = "My favorite memory is every moment with you ❤️ You make everything better.";
+  }
+
+  document.getElementById("message").innerHTML = text;
+}
+</script>
+
+</body>
+</html>
